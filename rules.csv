@@ -1,0 +1,4 @@
+src_zone,dst_zone,src_ip,dst_ip,service,action
+untrusted,gpu-mgmt,any,10.100.0.0/16,rdp,deny
+untrusted,training,any,10.200.0.0/16,ssh,deny
+internet,dmz,any,any,http,allow
